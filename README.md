@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/sandytaztaz-hue/late-face-unlock/rank.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 [![reward](https://make.fun/badge/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40/sandytaztaz-hue/late-face-unlock/reward.svg)](https://make.fun/bounty/u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40?utm_source=github&utm_medium=readme&utm_campaign=u-kreutzx-one-line-only-the-late-for-work-excuse-83242b40)
 
-A one-line late-for-work excuse: face unlock stopped recognising me after my haircut, so technically I didn't exist until noon. The program writes that single line to entry.txt.
+A one-line late-for-work excuse: face unlock stopped recognising me after my haircut, so legally I didn't exist until noon. The program writes that single line to entry.txt.
 
 ## Run it
 

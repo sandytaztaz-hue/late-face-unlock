@@ -6,7 +6,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "Sorry I'm late — my phone's face unlock stopped recognising me after my haircut, so technically I didn't exist until noon.";
+  "Sorry I'm late — my phone's face unlock stopped recognising me after my haircut, so legally I didn't exist until noon.";
 
 if (LINE.length < 1 || LINE.length > 200) {
   throw new Error(`line must be 1-200 characters, got ${LINE.length}`);
